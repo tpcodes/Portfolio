@@ -1,0 +1,14 @@
+
+body{margin:0;font-family:Inter,sans-serif;background:#07111f;color:#fff}
+nav{position:sticky;top:0;background:rgba(0,0,0,.4);backdrop-filter:blur(10px);display:flex;justify-content:space-between;padding:18px 8%}
+nav a{color:white;text-decoration:none;margin-left:16px}
+.hero{display:flex;align-items:center;justify-content:space-between;padding:70px 8%;background:linear-gradient(135deg,#0f172a,#1e40af)}
+.hero img{width:320px;height:320px;border-radius:50%;object-fit:cover;border:5px solid white}
+.buttons a{display:inline-block;margin-right:10px;padding:12px 18px;background:#2563eb;color:#fff;text-decoration:none;border-radius:10px}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:15px;padding:20px 8%}
+.stats div,.card,.grid div{background:rgba(255,255,255,.08);backdrop-filter:blur(12px);border-radius:18px}
+.stats div{text-align:center;padding:20px}
+.card{margin:20px 8%;padding:25px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.grid div{padding:18px}
+a{color:#7dd3fc}
